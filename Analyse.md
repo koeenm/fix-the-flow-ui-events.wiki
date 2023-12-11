@@ -19,6 +19,6 @@ event gebeurt wanneer de muis knop word losgelaten op het element<br><br>
 event gebeurt wanneer de muis word ingedrukt op het element<br><br>
 * 'keydown'<br>
 event gebeurt wanneer de desbetreffende toets word ingedrukt<br><br>
-* 'dragstart' en 'drag'<br>
-event gebeurt wanneer er een tekst of element word gesleept
-ik weet alleen nog niet precies het verschil<br><br>
+
+<br>
+Maar er zijn er nog zo veel meer. Hier is een voorbeeld van een [animationed](https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event) event. In de linker balk van de site staan alle eventListeners.
