@@ -5,6 +5,14 @@ Navigeer makkelijk door deze wiki
 ## Inhoud
 
 >[Analyseren](https://github.com/koeenm/fix-the-flow-ui-events/wiki/analyseren)<br>
-[Ontwerpen](https://github.com/koeenm/fix-the-flow-ui-events/wiki/ontwerpen)<br>
 [Bouwen](https://github.com/koeenm/fix-the-flow-ui-events/wiki/bouwen)<br>
-[Testen](https://github.com/koeenm/fix-the-flow-ui-events/wiki/testen)
+
+Scroll op deze pagina verder om alle ui-events te zien.
+
+### Event 1
+
+Ik wilde een 'click' event gebruiken om de achtergrond van kleur te laten veranderen. Dus in het kort: <br>
+![click event](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/971d43a5-182b-4872-bc0f-887437883902)
+
+
+
