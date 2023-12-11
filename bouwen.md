@@ -14,3 +14,10 @@ frontend.addEventListener('click', function() {
   frontend.classList.toggle('frontend')
 })
 ```
+
+Voor de het event 'click': <br>
+![image](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/b0e3da63-9c2d-4584-9b8c-b8d8a83c5bec)
+
+Na het event 'click': <br>
+![image](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/78218adb-38c7-47b1-9c2b-eae1845fc3a5)
+
