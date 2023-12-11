@@ -21,4 +21,6 @@ event gebeurt wanneer de muis word ingedrukt op het element<br><br>
 event gebeurt wanneer de desbetreffende toets word ingedrukt<br><br>
 
 <br>
-Maar er zijn er nog zo veel meer. Hier is een voorbeeld van een [animationed](https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event) event. In de linker balk van de site staan alle eventListeners.
+Maar er zijn er nog zo veel meer. Hier is een voorbeeld van een 
+
+[animationed](https://developer.mozilla.org/en-US/docs/Web/API/Element/animationend_event) event. In de linker balk van de site staan alle eventListeners.
