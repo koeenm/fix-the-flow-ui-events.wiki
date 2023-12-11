@@ -21,15 +21,18 @@ let frontend = document.querySelector('a:nth-of-type(1)')
 ```
 <br>
 Daarna voeg je een eventListener toe, in dit geval is dat 'click':
+
 ``` JS
 frontend.addEventListener('click', function() {
 ```
 en tot slot voeg je de class toe die activeert wanneer het event is geweest, in dit geval word de class 'frontend' getoggled:
+
 ``` JS
   frontend.classList.toggle('frontend')
 })
 ```
 In het geheel komt het er dan zo uit te zien:
+
 ``` JS
 let frontend = document.querySelector('a:nth-of-type(1)')
 
@@ -41,5 +44,10 @@ frontend.addEventListener('click', function() {
 <br>
 Wat er dan gebeurt is dit:
 
+Voor het event 'click': <br>
+![image](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/b0e3da63-9c2d-4584-9b8c-b8d8a83c5bec)
+
+Na het event 'click': <br>
+![image](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/78218adb-38c7-47b1-9c2b-eae1845fc3a5)
 
 
