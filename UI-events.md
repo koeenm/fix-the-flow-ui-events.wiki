@@ -1,3 +1,5 @@
+In deze deeltaak oefenen we moet UI events. We gaan korte interacties maken en met verschillende eventListeners werken.
+
 Scroll op deze pagina verder om alle ui-events te zien.
 
 ### Event 1
