@@ -113,7 +113,7 @@ Hierna schrijf je de functie. In de functie schrijf je 'if', wat aanduid dat, in
   }
 ```
 
-## Button 4
+## Event 4
 
 Op deze knop doe ik weer een keydown. Hier druk ik in plaats van '1' '2' in, ik heb twee keer een keydown gemaakt, omdat ik deze in eerst instantie lastig vond om te maken. Daarom wilde ik hem voor herhaling nog een keer maken zodat ik het beter kan.
 
@@ -130,7 +130,7 @@ function key2(event) {
 ```
 De javascript is vrijwel hetzelfde als bij de vorige keydown event. Het enige verschil is dat je hier op '2' klikt, en wanneer je daarop klikt word er een andere class getoggled genaamt 'flipper'. Dit betekend dat hij in dit geval een andere animatie zal tonen.
 
-## Button 5
+## Event 5
 
 Ik wil hoveren over de knop, en dan moet er een animatie gebeuren. Dit kan je in principe ook met css doen, maar ik wil oefenen met javascript.
 
@@ -156,7 +156,7 @@ En tot slot schrijf je de functie:
   }
 ```
 
-## Button 6
+## Event 6
 
 Bij deze knop komt de animatie, wanneer je met je muis over het element gaat en er ook weer vanaf gaat. Dit doe je met mouseleave:
 
@@ -172,7 +172,7 @@ Wanneer die event is voltooid word de class 'scale-down' getoggled:
   }
 ```
 
-## Button 7
+## Event 7
 
 Als je op CTRL + C klikt word de animatie uitgevoerd:
 
@@ -180,7 +180,7 @@ Als je op CTRL + C klikt word de animatie uitgevoerd:
 document.addEventListener('copy', theHandler)
 ```
 
-## Button 8 
+## Event 8 
 
 Hier bij is het principe als de vorige knop hetzelfde. Alleen in plaats van dat je hier kopieert, plak je hier. Dus gebruik je CTRL + V.
 
