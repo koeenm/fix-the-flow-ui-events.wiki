@@ -44,9 +44,14 @@ Na het event 'click': <br>
 
 ### Event 2
 
+![IMG_1516](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/c8c497f2-a4f9-4c9a-a22e-2729df190d71)
+
 Bij dit event wilde ik in plaats van een 'click' event de functie pas te laten werken wanneer je heb gedubbelklikt op het element. Dat doe je moet 'dblclick'. Dit ziet er zo uit: 
 
 ``` JS
 design.addEventListener('dblclick', function() {
 ```
 
+### Event 3
+
+![IMG_1515](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/7a5906b0-f8fb-4eb9-9fdf-751d6ab8511d)
