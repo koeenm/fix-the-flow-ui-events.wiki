@@ -44,7 +44,7 @@ Na het event 'click': <br>
 
 ### Event 2
 
-![IMG_1516](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/c8c497f2-a4f9-4c9a-a22e-2729df190d71)
+![IMG_1515](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/7a5906b0-f8fb-4eb9-9fdf-751d6ab8511d)
 
 Bij dit event wilde ik in plaats van een 'click' event de functie pas te laten werken wanneer je heb gedubbelklikt op het element. Dat doe je moet 'dblclick'. Dit ziet er zo uit: 
 
@@ -54,4 +54,24 @@ design.addEventListener('dblclick', function() {
 
 ### Event 3
 
-![IMG_1515](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/7a5906b0-f8fb-4eb9-9fdf-751d6ab8511d)
+![IMG_1516](https://github.com/koeenm/fix-the-flow-ui-events/assets/144009715/c8c497f2-a4f9-4c9a-a22e-2729df190d71)
+
+Hier wil ik een keydown maken. Dit is al wat geavenceerder, maar de basisregels blijven hetzelfde. 
+
+Ik begin met het definieren van een let:
+
+``` JS
+let and = document.querySelector('a:nth-of-type(3)')
+```
+
+Daarna voeg ik hier een eventListener aan toe:
+
+``` JS
+document.addEventListener('keydown', key1) //schrijf 'document' in plaats van de let (naam) want anders werkt de keydown niet goed
+
+// BELANGRIJK -------------------------------------------------
+// als je eerst de let (naam) schrijft dan werkt het event alleen wanneer je gefocust bent op de functie. Met document hoef je niet gefocust te zijn op de functie.
+// ------------------------------------------------------------
+```
+
+Ik heb hierbij extra informatie geschreven. Eerst had ik een probleem waarbij ik gefocust moest zijn op de knop voordat de keydown interactie werkte, maar door 'document' voor de eventListener te schrijven inplaats van de naam van mijn let.
